@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T10:01:43.5705863Z",
+  "title": "Design System: RHIZON",
+  "extensions": {
+    "native": {
+      "previewPolicy": "Self-contained HTML/CSS translations only; Manrope falls back when unavailable. These snippets do not reproduce Flutter rendering or certify native interaction states.",
+      "identity": "Provisional leaf; final standalone logo not supplied",
+      "bleMaxWidthDp": 720,
+      "contentMaxWidthDp": 1320,
+      "sources": [
+        "mobile/lib/app.dart",
+        "mobile/lib/ui/liquid_theme.dart",
+        "mobile/lib/screens/auth.dart",
+        "mobile/lib/screens/home_dashboard.dart",
+        "mobile/lib/screens/ble_devices.dart",
+        "mobile/lib/screens/workspace.dart"
+      ],
+      "assetProvenance": "mobile/assets/PROVENANCE.md",
+      "authMaxWidthDp": 410,
+      "platform": "Android",
+      "review": {
+        "level": "widget-render only",
+        "limits": [
+          "No physical BLE validation",
+          "No physical camera-transfer validation",
+          "Native app not installed on hardware",
+          "Widget keyboard insets do not validate native keyboard",
+          "GPU blur performance not validated"
+        ],
+        "reportedValidation": [
+          "10 Flutter tests pass",
+          "11 backend tests pass",
+          "Firmware compiled with ESP32 core 4.0.0",
+          "Actual Groq response through local browser"
+        ],
+        "artifacts": [
+          "mobile/test/goldens/signin.png",
+          "mobile/test/goldens/signup.png",
+          "mobile/test/goldens/desktop.png",
+          "mobile/test/goldens/phone.png",
+          "mobile/test/goldens/scanner-large-text.png",
+          "mobile/test/goldens/signup-mobile-keyboard.png"
+        ]
+      },
+      "framework": "Flutter / Material 3 via material_ui"
+    },
+    "motion": [
+      {
+        "name": "auth-orbit",
+        "value": "48s continuous linear cycle",
+        "purpose": "Flutter AnimationController orbit; stops under MediaQuery.disableAnimationsOf"
+      }
+    ],
+    "glass": {
+      "gradientDirection": "topLeft to bottomRight",
+      "blurSigmaDp": 14,
+      "borderWidthDp": 1
+    },
+    "typographyMeta": {
+      "panel-title": {
+        "displayName": "Panel title",
+        "purpose": "Dashboard panel heading"
+      },
+      "dashboard-headline": {
+        "displayName": "Dashboard headline",
+        "purpose": "28sp below viewport width 1000dp, 32sp otherwise"
+      },
+      "metric": {
+        "displayName": "Metric",
+        "purpose": "Measured value or unavailable em dash"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Compact dashboard metadata"
+      },
+      "auth-headline": {
+        "displayName": "Authentication headline",
+        "purpose": "31sp below 600dp, 35sp otherwise"
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Omitted in compact auth header"
+      }
+    },
+    "colorMeta": {
+      "primary": {
+        "tonalRamp": [
+          "oklch(15% 0.12 165)",
+          "oklch(27% 0.12 165)",
+          "oklch(39% 0.12 165)",
+          "oklch(51% 0.12 165)",
+          "oklch(63% 0.12 165)",
+          "oklch(75% 0.12 165)",
+          "oklch(87% 0.12 165)",
+          "oklch(95% 0.12 165)"
+        ],
+        "displayName": "Observatory mint",
+        "role": "primary"
+      },
+      "on-primary": {
+        "tonalRamp": [
+          "oklch(15% 0.025 165)",
+          "oklch(27% 0.025 165)",
+          "oklch(39% 0.025 165)",
+          "oklch(51% 0.025 165)",
+          "oklch(63% 0.025 165)",
+          "oklch(75% 0.025 165)",
+          "oklch(87% 0.025 165)",
+          "oklch(95% 0.025 165)"
+        ],
+        "displayName": "Deep mint ink",
+        "role": "neutral"
+      },
+      "secondary": {
+        "tonalRamp": [
+          "oklch(15% 0.12 40)",
+          "oklch(27% 0.12 40)",
+          "oklch(39% 0.12 40)",
+          "oklch(51% 0.12 40)",
+          "oklch(63% 0.12 40)",
+          "oklch(75% 0.12 40)",
+          "oklch(87% 0.12 40)",
+          "oklch(95% 0.12 40)"
+        ],
+        "displayName": "Warm coral",
+        "role": "secondary"
+      },
+      "background": {
+        "tonalRamp": [
+          "oklch(15% 0.025 240)",
+          "oklch(27% 0.025 240)",
+          "oklch(39% 0.025 240)",
+          "oklch(51% 0.025 240)",
+          "oklch(63% 0.025 240)",
+          "oklch(75% 0.025 240)",
+          "oklch(87% 0.025 240)",
+          "oklch(95% 0.025 240)"
+        ],
+        "displayName": "Midnight navy",
+        "role": "neutral"
+      },
+      "auth-background": {
+        "tonalRamp": [
+          "oklch(15% 0.02 240)",
+          "oklch(27% 0.02 240)",
+          "oklch(39% 0.02 240)",
+          "oklch(51% 0.02 240)",
+          "oklch(63% 0.02 240)",
+          "oklch(75% 0.02 240)",
+          "oklch(87% 0.02 240)",
+          "oklch(95% 0.02 240)"
+        ],
+        "displayName": "Orbital black-blue",
+        "role": "neutral"
+      },
+      "surface": {
+        "tonalRamp": [
+          "oklch(15% 0.025 240)",
+          "oklch(27% 0.025 240)",
+          "oklch(39% 0.025 240)",
+          "oklch(51% 0.025 240)",
+          "oklch(63% 0.025 240)",
+          "oklch(75% 0.025 240)",
+          "oklch(87% 0.025 240)",
+          "oklch(95% 0.025 240)"
+        ],
+        "displayName": "Deep blue surface",
+        "role": "neutral"
+      },
+      "foreground": {
+        "tonalRamp": [
+          "oklch(15% 0.008 200)",
+          "oklch(27% 0.008 200)",
+          "oklch(39% 0.008 200)",
+          "oklch(51% 0.008 200)",
+          "oklch(63% 0.008 200)",
+          "oklch(75% 0.008 200)",
+          "oklch(87% 0.008 200)",
+          "oklch(95% 0.008 200)"
+        ],
+        "displayName": "Cold paper",
+        "role": "neutral"
+      },
+      "muted": {
+        "tonalRamp": [
+          "oklch(15% 0.02 220)",
+          "oklch(27% 0.02 220)",
+          "oklch(39% 0.02 220)",
+          "oklch(51% 0.02 220)",
+          "oklch(63% 0.02 220)",
+          "oklch(75% 0.02 220)",
+          "oklch(87% 0.02 220)",
+          "oklch(95% 0.02 220)"
+        ],
+        "displayName": "Mist blue",
+        "role": "neutral"
+      },
+      "outline": {
+        "tonalRamp": [
+          "oklch(15% 0.03 230)",
+          "oklch(27% 0.03 230)",
+          "oklch(39% 0.03 230)",
+          "oklch(51% 0.03 230)",
+          "oklch(63% 0.03 230)",
+          "oklch(75% 0.03 230)",
+          "oklch(87% 0.03 230)",
+          "oklch(95% 0.03 230)"
+        ],
+        "displayName": "Slate outline",
+        "role": "neutral"
+      },
+      "field-fill": {
+        "tonalRamp": [
+          "oklch(15% 0.025 240)",
+          "oklch(27% 0.025 240)",
+          "oklch(39% 0.025 240)",
+          "oklch(51% 0.025 240)",
+          "oklch(63% 0.025 240)",
+          "oklch(75% 0.025 240)",
+          "oklch(87% 0.025 240)",
+          "oklch(95% 0.025 240)"
+        ],
+        "displayName": "Field ink",
+        "role": "neutral"
+      },
+      "field-outline": {
+        "tonalRamp": [
+          "oklch(15% 0.03 230)",
+          "oklch(27% 0.03 230)",
+          "oklch(39% 0.03 230)",
+          "oklch(51% 0.03 230)",
+          "oklch(63% 0.03 230)",
+          "oklch(75% 0.03 230)",
+          "oklch(87% 0.03 230)",
+          "oklch(95% 0.03 230)"
+        ],
+        "displayName": "Field edge",
+        "role": "neutral"
+      },
+      "glass-start": {
+        "tonalRamp": [
+          "oklch(15% 0.03 230)",
+          "oklch(27% 0.03 230)",
+          "oklch(39% 0.03 230)",
+          "oklch(51% 0.03 230)",
+          "oklch(63% 0.03 230)",
+          "oklch(75% 0.03 230)",
+          "oklch(87% 0.03 230)",
+          "oklch(95% 0.03 230)"
+        ],
+        "displayName": "Frosted blue start",
+        "role": "neutral"
+      },
+      "glass-end": {
+        "tonalRamp": [
+          "oklch(15% 0.025 230)",
+          "oklch(27% 0.025 230)",
+          "oklch(39% 0.025 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.025 230)",
+          "oklch(87% 0.025 230)",
+          "oklch(95% 0.025 230)"
+        ],
+        "displayName": "Frosted blue end",
+        "role": "neutral"
+      },
+      "glass-outline": {
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ],
+        "displayName": "Glass edge",
+        "role": "neutral"
+      },
+      "observation-accent": {
+        "tonalRamp": [
+          "oklch(15% 0.09 280)",
+          "oklch(27% 0.09 280)",
+          "oklch(39% 0.09 280)",
+          "oklch(51% 0.09 280)",
+          "oklch(63% 0.09 280)",
+          "oklch(75% 0.09 280)",
+          "oklch(87% 0.09 280)",
+          "oklch(95% 0.09 280)"
+        ],
+        "displayName": "Observation lavender",
+        "role": "tertiary"
+      },
+      "plant-accent": {
+        "tonalRamp": [
+          "oklch(15% 0.06 90)",
+          "oklch(27% 0.06 90)",
+          "oklch(39% 0.06 90)",
+          "oklch(51% 0.06 90)",
+          "oklch(63% 0.06 90)",
+          "oklch(75% 0.06 90)",
+          "oklch(87% 0.06 90)",
+          "oklch(95% 0.06 90)"
+        ],
+        "displayName": "Plant sand",
+        "role": "tertiary"
+      },
+      "error": {
+        "tonalRamp": [
+          "oklch(15% 0.1 25)",
+          "oklch(27% 0.1 25)",
+          "oklch(39% 0.1 25)",
+          "oklch(51% 0.1 25)",
+          "oklch(63% 0.1 25)",
+          "oklch(75% 0.1 25)",
+          "oklch(87% 0.1 25)",
+          "oklch(95% 0.1 25)"
+        ],
+        "displayName": "Soft error",
+        "role": "secondary"
+      }
+    },
+    "shadows": [
+      {
+        "name": "glass-rest",
+        "value": "none",
+        "purpose": "Blur and tonal gradients supply depth; cards have zero elevation"
+      }
+    ],
+    "tonalRampPolicy": "Synthesized OKLCH preview ramps; alpha is omitted and source tokens remain normative in DESIGN.md. These are not additional app palette tokens.",
+    "breakpoints": [
+      {
+        "name": "compact-auth",
+        "value": "600dp"
+      },
+      {
+        "name": "navigation-rail",
+        "value": "720dp"
+      },
+      {
+        "name": "dashboard-content-columns",
+        "value": "760dp available content width"
+      },
+      {
+        "name": "dashboard-headline",
+        "value": "1000dp viewport width"
+      }
+    ]
+  },
+  "components": [
+    {
+      "description": "Illustrative Flutter FilledButton translation; native states inherit Material.",
+      "html": "<button class=\"ds-primary\">Connect RHIZON</button>",
+      "refersTo": "button-primary",
+      "css": ".ds-primary{font:500 14px Manrope,Arial,sans-serif;min-width:48px;min-height:52px;padding:0 24px;border:0;border-radius:14px;background:#79E8C3;color:#09271F}.ds-primary:hover{filter:brightness(1.07)}.ds-primary:active{filter:brightness(.93)}.ds-primary:disabled{opacity:.38}.ds-primary:focus-visible{outline:2px solid #79E8C3;outline-offset:3px}",
+      "kind": "button",
+      "name": "Primary action"
+    },
+    {
+      "description": "Secondary action with native Material feedback.",
+      "html": "<button class=\"ds-outline\">Explore Demo Mode</button>",
+      "refersTo": "button-outline",
+      "css": ".ds-outline{font:500 14px Manrope,Arial,sans-serif;min-height:50px;padding:0 24px;border:1px solid #46616F;border-radius:14px;background:transparent;color:#E3ECEF}.ds-outline:hover{background:#ffffff0d}.ds-outline:active{background:#ffffff1a}.ds-outline:focus-visible{outline:2px solid #79E8C3;outline-offset:3px}.ds-outline:disabled{opacity:.38}",
+      "kind": "button",
+      "name": "Outlined action"
+    },
+    {
+      "description": "Calibration helper wraps outside the native field.",
+      "html": "<label class=\"ds-field\">Scale, mm/pixel<input aria-label=\"Scale, mm per pixel\"><small>Optional. Physical dimensions require calibration.</small></label>",
+      "refersTo": "field",
+      "css": ".ds-field{display:grid;gap:8px;font:14px Manrope,Arial,sans-serif;color:#B2C3CA}.ds-field input{padding:20px 18px;border:1px solid #304451;border-radius:14px;background:rgba(20,33,43,.667);color:#F0F6F6;font:16px Manrope,Arial,sans-serif}.ds-field input:hover{border-color:#46616F}.ds-field input:focus-visible{outline:1.4px solid #79E8C3;outline-offset:0}.ds-field small{line-height:1.6}",
+      "kind": "input",
+      "name": "Research field"
+    },
+    {
+      "description": "Literal gradient and blur translation; browser rendering is illustrative.",
+      "html": "<article class=\"ds-glass\"><strong>A window into the roots</strong><p>No camera images yet.</p></article>",
+      "refersTo": "glass-panel",
+      "css": ".ds-glass{padding:24px;border-radius:24px;border:1px solid rgba(255,255,255,.188);background:linear-gradient(135deg,rgba(35,59,72,.667),rgba(17,35,44,.710));backdrop-filter:blur(14px);color:#F0F6F6;font:14px Manrope,Arial,sans-serif;box-shadow:none}.ds-glass strong{font-size:17px}.ds-glass p{color:#B2C3CA;line-height:1.6}",
+      "kind": "card",
+      "name": "Glass panel"
+    },
+    {
+      "description": "Text and icon communicate connection independently of color.",
+      "html": "<span class=\"ds-status\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"6\" r=\"4\" fill=\"currentColor\"/></svg>Connected</span>",
+      "refersTo": "status-pill",
+      "css": ".ds-status{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(121,232,195,.25);border-radius:30px;background:rgba(121,232,195,.1);color:#79E8C3;font:600 12px Manrope,Arial,sans-serif}",
+      "kind": "chip",
+      "name": "Device status"
+    },
+    {
+      "name": "Workspace navigation",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Workspace\"><button aria-current=\"page\">Home</button><button>Measurements</button><button>Scan</button><button>AI Lab</button><button>Profile</button></nav>",
+      "description": "Five native destinations; bottom bar below 720dp, labeled rail from 720dp.",
+      "css": ".ds-nav{display:flex;gap:4px;padding:12px 4px;background:rgba(16,33,45,.922)}.ds-nav button{flex:1;min-height:48px;padding:4px;border:0;border-radius:20px;background:transparent;color:#B2C3CA;font:12px Manrope,Arial,sans-serif}.ds-nav button[aria-current]{background:#79E8C3;color:#09271F}.ds-nav button:hover{filter:brightness(1.1);background-color:#ffffff12}.ds-nav button:active{filter:brightness(.9)}.ds-nav button:focus-visible{outline:2px solid #79E8C3;outline-offset:2px}",
+      "kind": "nav"
+    },
+    {
+      "name": "Analytical selection",
+      "html": "<div class=\"ds-analysis\"><button aria-pressed=\"true\">Moisture</button><button aria-pressed=\"false\">Temperature</button></div>",
+      "description": "Coral selection within the dashboard analysis controls.",
+      "css": ".ds-analysis{display:inline-flex;border:1px solid #46616F;border-radius:28px;overflow:hidden}.ds-analysis button{padding:12px 18px;border:0;background:#132632;color:#F0F6F6;font:14px Manrope,Arial,sans-serif}.ds-analysis button[aria-pressed=\"true\"]{background:#FFAA8E;color:#1d1612}.ds-analysis button:hover{filter:brightness(1.08)}.ds-analysis button:active{filter:brightness(.94)}.ds-analysis button:focus-visible{outline:2px solid #79E8C3;outline-offset:-3px}",
+      "kind": "chip"
+    }
+  ],
+  "narrative": {
+    "northStar": "Orbital research observatory",
+    "donts": [
+      "**Don't** use decorative waves as root or camera evidence.",
+      "**Don't** infer successful START/STOP from sending a command.",
+      "**Don't** fabricate readings, history, geometry, accuracy or diagnoses.",
+      "**Don't** present the provisional leaf as a supplied final logo.",
+      "**Don't** treat widget renders or browser assistant responses as installed-native or physical-hardware validation."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Rule",
+        "body": "Decoration must never stand in for a received camera frame, a measured value or a successful device acknowledgement.",
+        "section": "colors"
+      }
+    ],
+    "overview": "RHIZON pairs dark centered orbital authentication with a liquid-glass research dashboard, following the user's supplied references. Mint actions, coral selections and Manrope typography connect the surfaces. This is a native Flutter/Material adaptation of the React references.\n\nTranslucent blue-navy panels sit over the supplied abstract blue-wave decoration. Camera images and measurements remain evidence with explicit missing-data states. Russian and English share the same hierarchy. The leaf mark is provisional; no final standalone logo was supplied. Asset sources and the Manrope license are recorded in `mobile/assets/PROVENANCE.md`.",
+    "keyCharacteristics": [
+      "Centered, scrollable orbital entry.",
+      "Blurred blue-navy glass over decorative waves.",
+      "Mint actions and coral analytical selections.",
+      "Native controls and truthful empty states."
+    ],
+    "dos": [
+      "**Do** preserve orbital entry and the blue-navy glass workspace in Flutter.",
+      "**Do** use mint actions and coral analytical selections and assistant accents.",
+      "**Do** preserve 600dp compact-auth, 720dp navigation and 760dp content thresholds.",
+      "**Do** support Russian and English with scrolling, wrapping and text scaling.",
+      "**Do** label missing data, demo state, device acknowledgement and external-AI context sharing.",
+      "**Do** stop orbits when the platform disables animations."
+    ]
+  }
+}
