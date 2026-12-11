@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T22:03:17.100Z",
+  "title": "Design System: RHIZON Native Wi-Fi",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Primary",
+        "tonalRamp": [
+          "oklch(15% 0.03 165)",
+          "oklch(27% 0.072 165)",
+          "oklch(39% 0.102 165)",
+          "oklch(51% 0.12 165)",
+          "oklch(63% 0.12 165)",
+          "oklch(75% 0.102 165)",
+          "oklch(87% 0.06 165)",
+          "oklch(95% 0.018 165)"
+        ]
+      },
+      "on-primary": {
+        "role": "neutral",
+        "displayName": "On Primary",
+        "tonalRamp": [
+          "oklch(15% 0.0063 165)",
+          "oklch(27% 0.015 165)",
+          "oklch(39% 0.0213 165)",
+          "oklch(51% 0.025 165)",
+          "oklch(63% 0.025 165)",
+          "oklch(75% 0.0213 165)",
+          "oklch(87% 0.0125 165)",
+          "oklch(95% 0.0037 165)"
+        ]
+      },
+      "selection-container": {
+        "role": "neutral",
+        "displayName": "Selection Container",
+        "tonalRamp": [
+          "oklch(15% 0.0063 165)",
+          "oklch(27% 0.015 165)",
+          "oklch(39% 0.0213 165)",
+          "oklch(51% 0.025 165)",
+          "oklch(63% 0.025 165)",
+          "oklch(75% 0.0213 165)",
+          "oklch(87% 0.0125 165)",
+          "oklch(95% 0.0037 165)"
+        ]
+      },
+      "secondary": {
+        "role": "secondary",
+        "displayName": "Secondary",
+        "tonalRamp": [
+          "oklch(15% 0.03 35)",
+          "oklch(27% 0.072 35)",
+          "oklch(39% 0.102 35)",
+          "oklch(51% 0.12 35)",
+          "oklch(63% 0.12 35)",
+          "oklch(75% 0.102 35)",
+          "oklch(87% 0.06 35)",
+          "oklch(95% 0.018 35)"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Background",
+        "tonalRamp": [
+          "oklch(15% 0.0063 230)",
+          "oklch(27% 0.015 230)",
+          "oklch(39% 0.0213 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.0213 230)",
+          "oklch(87% 0.0125 230)",
+          "oklch(95% 0.0037 230)"
+        ]
+      },
+      "background-end": {
+        "role": "neutral",
+        "displayName": "Background End",
+        "tonalRamp": [
+          "oklch(15% 0.0063 230)",
+          "oklch(27% 0.015 230)",
+          "oklch(39% 0.0213 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.0213 230)",
+          "oklch(87% 0.0125 230)",
+          "oklch(95% 0.0037 230)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0063 230)",
+          "oklch(27% 0.015 230)",
+          "oklch(39% 0.0213 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.0213 230)",
+          "oklch(87% 0.0125 230)",
+          "oklch(95% 0.0037 230)"
+        ]
+      },
+      "instrument-panel": {
+        "role": "neutral",
+        "displayName": "Instrument Panel",
+        "tonalRamp": [
+          "oklch(15% 0.0063 230)",
+          "oklch(27% 0.015 230)",
+          "oklch(39% 0.0213 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.0213 230)",
+          "oklch(87% 0.0125 230)",
+          "oklch(95% 0.0037 230)"
+        ]
+      },
+      "photo-background": {
+        "role": "neutral",
+        "displayName": "Photo Background",
+        "tonalRamp": [
+          "oklch(15% 0.0063 230)",
+          "oklch(27% 0.015 230)",
+          "oklch(39% 0.0213 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.0213 230)",
+          "oklch(87% 0.0125 230)",
+          "oklch(95% 0.0037 230)"
+        ]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Foreground",
+        "tonalRamp": [
+          "oklch(15% 0.0063 230)",
+          "oklch(27% 0.015 230)",
+          "oklch(39% 0.0213 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.0213 230)",
+          "oklch(87% 0.0125 230)",
+          "oklch(95% 0.0037 230)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0063 230)",
+          "oklch(27% 0.015 230)",
+          "oklch(39% 0.0213 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.0213 230)",
+          "oklch(87% 0.0125 230)",
+          "oklch(95% 0.0037 230)"
+        ]
+      },
+      "outline": {
+        "role": "neutral",
+        "displayName": "Outline",
+        "tonalRamp": [
+          "oklch(15% 0.0063 230)",
+          "oklch(27% 0.015 230)",
+          "oklch(39% 0.0213 230)",
+          "oklch(51% 0.025 230)",
+          "oklch(63% 0.025 230)",
+          "oklch(75% 0.0213 230)",
+          "oklch(87% 0.0125 230)",
+          "oklch(95% 0.0037 230)"
+        ]
+      },
+      "error": {
+        "role": "secondary",
+        "displayName": "Error",
+        "tonalRamp": [
+          "oklch(15% 0.03 35)",
+          "oklch(27% 0.072 35)",
+          "oklch(39% 0.102 35)",
+          "oklch(51% 0.12 35)",
+          "oklch(63% 0.12 35)",
+          "oklch(75% 0.102 35)",
+          "oklch(87% 0.06 35)",
+          "oklch(95% 0.018 35)"
+        ]
+      },
+      "notice-error-background": {
+        "role": "secondary",
+        "displayName": "Notice Error Background",
+        "tonalRamp": [
+          "oklch(15% 0.0063 35)",
+          "oklch(27% 0.015 35)",
+          "oklch(39% 0.0213 35)",
+          "oklch(51% 0.025 35)",
+          "oklch(63% 0.025 35)",
+          "oklch(75% 0.0213 35)",
+          "oklch(87% 0.0125 35)",
+          "oklch(95% 0.0037 35)"
+        ]
+      },
+      "notice-error-text": {
+        "role": "secondary",
+        "displayName": "Notice Error Text",
+        "tonalRamp": [
+          "oklch(15% 0.03 35)",
+          "oklch(27% 0.072 35)",
+          "oklch(39% 0.102 35)",
+          "oklch(51% 0.12 35)",
+          "oklch(63% 0.12 35)",
+          "oklch(75% 0.102 35)",
+          "oklch(87% 0.06 35)",
+          "oklch(95% 0.018 35)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline-large": {
+        "displayName": "headline-large",
+        "purpose": "Explicit Compose Material typography role; unspecified roles retain platform defaults."
+      },
+      "headline-small": {
+        "displayName": "headline-small",
+        "purpose": "Explicit Compose Material typography role; unspecified roles retain platform defaults."
+      },
+      "title-large": {
+        "displayName": "title-large",
+        "purpose": "Explicit Compose Material typography role; unspecified roles retain platform defaults."
+      },
+      "title-medium": {
+        "displayName": "title-medium",
+        "purpose": "Explicit Compose Material typography role; unspecified roles retain platform defaults."
+      },
+      "body-large": {
+        "displayName": "body-large",
+        "purpose": "Explicit Compose Material typography role; unspecified roles retain platform defaults."
+      },
+      "body-medium": {
+        "displayName": "body-medium",
+        "purpose": "Explicit Compose Material typography role; unspecified roles retain platform defaults."
+      },
+      "label-large": {
+        "displayName": "label-large",
+        "purpose": "Explicit Compose Material typography role; unspecified roles retain platform defaults."
+      }
+    },
+    "shadows": [
+      {
+        "name": "instrument-rest",
+        "value": "none",
+        "purpose": "No custom shadow or tonal elevation on shared surfaces; Material overlays retain defaults."
+      }
+    ],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "navigation-rail",
+        "value": "600dp window width, inclusive"
+      }
+    ],
+    "tonalRampPolicy": "Synthesized OKLCH preview ramps only, chroma reduced near black and white; alpha omitted. DESIGN.md primitives remain normative; these ramps are not app palette tokens.",
+    "native": {
+      "platform": "Android",
+      "framework": "Kotlin / Jetpack Compose / Material 3",
+      "theme": "Fixed dark; transparent system bars with light icons via SystemBarStyle.dark",
+      "standardPageMaxWidthDp": 760,
+      "historyWidth": "Full available width; no standard-page cap",
+      "sources": [
+        "app/src/main/java/kz/rhizon/nativeapp/ui/Theme.kt",
+        "app/src/main/java/kz/rhizon/nativeapp/ui/Screens.kt",
+        "app/src/main/java/kz/rhizon/nativeapp/MainActivity.kt",
+        "app/src/main/res/font/manrope_regular.xml",
+        "app/src/main/res/font/manrope_bold.xml"
+      ],
+      "fontProvenance": "manrope.ttf and assets/Manrope-OFL.txt copied unchanged from ../mobile/assets; SHA-256 equality checked. SIL OFL 1.1; resource XML selects weights 400 and 700.",
+      "previewPolicy": "Self-contained browser translations, not Compose snapshots. px numerically illustrates dp/sp at unit scale; does not certify Android states or metrics. No root imagery.",
+      "review": {
+        "level": "Installed Android 15 / API 35 emulator UiAutomation",
+        "artifacts": [
+          "../.impeccable/review/native/phone-home.png",
+          "../.impeccable/review/native/phone-devices.png",
+          "../.impeccable/review/native/phone-large-text-home.png",
+          "../.impeccable/review/native/tablet-home.png"
+        ],
+        "reportedValidation": [
+          "20 JVM tests pass",
+          "All seven destinations pass instrumentation in phone, narrow 130% text and tablet configurations",
+          "Final rebuilt APK installed; standard-phone system bars recaptured under OS light appearance"
+        ],
+        "limits": [
+          "Physical ESP32 two-board and phone end-to-end validation pending",
+          "Emulator verification complete: final APK reapplies light system-icon flags on window focus; all 21 captures replaced after the OS launch transition; final all-seven-destination instrumentation reruns pass at standard phone, narrow 130% text and tablet. Reviewer marked both scored fixes resolved and returned ship within that fix scope; this does not establish physical board operation.",
+          "Native AI providers unavailable; no scientific accuracy claims"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Native Action translation; Compose supplies actual Material states.",
+      "html": "<button class=\"ds-primary\">Новое измерение</button>",
+      "css": ".ds-primary{font:700 14px/20px Manrope,Arial,sans-serif;width:100%;min-height:54px;padding:12px 24px;border:0;border-radius:14px;background:#79E8C3;color:#09271F}.ds-primary:hover{filter:brightness(1.08)}.ds-primary:active{filter:brightness(.92)}.ds-primary:focus-visible{outline:2px solid #79E8C3;outline-offset:3px}.ds-primary:disabled{opacity:.38}"
+    },
+    {
+      "name": "Outlined secondary action",
+      "kind": "button",
+      "description": "Illustrative Material outlined shape; native defaults govern the app.",
+      "html": "<button class=\"ds-outline\">История измерений</button>",
+      "css": ".ds-outline{font:700 14px/20px Manrope,Arial,sans-serif;width:100%;min-height:40px;padding:10px 24px;border:1px solid #46616F;border-radius:24px;background:transparent;color:#79E8C3}.ds-outline:hover{filter:brightness(1.08)}.ds-outline:active{filter:brightness(.92)}.ds-outline:focus-visible{outline:2px solid #79E8C3;outline-offset:3px}.ds-outline:disabled{opacity:.38}"
+    },
+    {
+      "name": "Sensor IP field",
+      "kind": "input",
+      "description": "Labeled single-line Material outlined field; browser preview approximates native defaults.",
+      "html": "<label class=\"ds-field\">IP датчиков<input aria-label=\"IP датчиков\" placeholder=\"Например, 192.168.4.2\"></label>",
+      "css": ".ds-field{display:grid;gap:8px;color:#B2C3CA;font:14px/22px Manrope,Arial,sans-serif}.ds-field input{padding:16px;border:1px solid #46616F;border-radius:4px;background:transparent;color:#F0F6F6;font:16px/25px Manrope,Arial,sans-serif}.ds-field input:hover{border-color:#F0F6F6}.ds-field input:focus-visible{outline:2px solid #79E8C3}.ds-field input[aria-invalid=\"true\"]{border-color:#FFB4AB}"
+    },
+    {
+      "name": "Instrument panel",
+      "kind": "card",
+      "refersTo": "instrument-panel",
+      "description": "Flat translucent grouping; equal flexible columns name device state.",
+      "html": "<section class=\"ds-panel\"><div><span>DevKit</span><strong>Не подключён</strong></div><div><span>Камера</span><span>Не проверена</span></div></section>",
+      "css": ".ds-panel{display:grid;gap:14px;padding:20px;border-radius:20px;background:rgba(19,38,50,.92);color:#F0F6F6;font:14px/22px Manrope,Arial,sans-serif}.ds-panel div{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.ds-panel div>span:first-child{color:#B2C3CA}.ds-panel strong{color:#FFAA8E;font-weight:400}"
+    },
+    {
+      "name": "Compact workspace navigation",
+      "kind": "nav",
+      "description": "Four compact destinations; native rail exposes all seven from 600dp. Browser illustrates selection only.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Разделы\"><button aria-current=\"page\">Главная</button><button>История</button><button>Камера</button><button>Приборы</button></nav>",
+      "css": ".ds-nav{display:flex;gap:4px;padding:12px 4px;background:#081520}.ds-nav button{flex:1;min-height:48px;border:0;border-radius:20px;background:transparent;color:#B2C3CA;font:700 12px/18px Manrope,Arial,sans-serif}.ds-nav button[aria-current]{background:#24483D;color:#FFAA8E}.ds-nav button:hover{filter:brightness(1.15)}.ds-nav button:active{filter:brightness(.9)}.ds-nav button:focus-visible{outline:2px solid #79E8C3}"
+    },
+    {
+      "name": "Empty photograph",
+      "kind": "custom",
+      "refersTo": "photo",
+      "description": "Named absence, never sample root imagery. Actual JPEGs use fit scaling.",
+      "html": "<section class=\"ds-photo\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M3 6h4l2-3h6l2 3h4v15H3z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/></svg><strong>Снимков пока нет</strong><span>Подключите RHIZON-CAM и сделайте первое измерение</span></section>",
+      "css": ".ds-photo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:184px;padding:24px;border-radius:18px;background:#0A1821;color:#B2C3CA;font:14px/22px Manrope,Arial,sans-serif}.ds-photo strong{color:#F0F6F6;font:700 16px/24px Manrope,Arial,sans-serif}"
+    },
+    {
+      "name": "Error notice",
+      "kind": "custom",
+      "refersTo": "notice-error",
+      "description": "Readable named failure in a warm tonal surface.",
+      "html": "<aside class=\"ds-notice\">Нет Wi-Fi в сети прибора. Откройте настройки и подключитесь к RHIZON-CAM.</aside>",
+      "css": ".ds-notice{padding:14px;border-radius:12px;background:#382A28;color:#FFC6B5;font:14px/22px Manrope,Arial,sans-serif}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Orbital research observatory",
+    "overview": "This Kotlin/Jetpack Compose application extends RHIZON's existing navy, mint, coral and Manrope identity. Its native expression is a restrained research workspace: tonal panels, clear device states and actual photographs. The inherited North Star names the established brand; orbital authentication and the decorative wave asset belong to the legacy Flutter surface and are not implemented here.\n\nNative Material 3 controls govern interaction. Evidence remains explicit: empty photographs, unavailable readings and disconnected providers receive readable text instead of simulated results. The current interface combines Russian labels with an English welcome heading; full localization is not yet established by this implementation.",
+    "keyCharacteristics": [
+      "Navy tonal workspace with mint identity and actions.",
+      "Coral attention cues and native selection feedback.",
+      "Scrollable research records with explicit missing-data states.",
+      "Four compact destinations, seven-section drawer and expanded rail."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Rule",
+        "body": "Decoration must never stand in for a received camera frame, a measured value or a successful device acknowledgement.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "**Do** extend the established navy, mint, coral and Manrope identity with native Material controls.",
+      "**Do** preserve the 600dp rail threshold, scrolling, safe areas, Android Back and font scaling.",
+      "**Do** name missing images, unavailable readings, device state and unavailable AI providers in text.",
+      "**Do** preserve photographs and sensor readings as evidence with separate acquisition times."
+    ],
+    "donts": [
+      "**Don't** import the legacy five-destination Flutter shell or orbital authentication into this native shell by assumption.",
+      "**Don't** fabricate root imagery, measurements, diagnoses, model accuracy or hidden-root geometry.",
+      "**Don't** infer physical board operation from emulator screenshots or protocol fixtures.",
+      "**Don't** turn earlier black status-bar icons into a dark-theme design rule."
+    ]
+  }
+}

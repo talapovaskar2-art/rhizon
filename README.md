@@ -1,5 +1,7 @@
 # RHIZON — Root Intelligence Platform
 
+**Новая версия под предоставленные Wi-Fi-прошивки: [android-native/README.md](android-native/README.md).** Нативный Kotlin/Jetpack Compose, отдельные ESP32-CAM и DevKit, Room и локальные JPEG. Сборка: `scripts/build-native-android.ps1`; APK: `output/rhizon-native-wifi-debug.apk`. Интеграция не требует изменения рабочей прошивки камеры. Ниже описана предыдущая Flutter/BLE-версия, сохранённая в `mobile/`; её облачные/ИИ-функции не следует приписывать новому нативному клиенту.
+
 Flutter Android-приложение и веб-превью на ноутбуке. Новый дизайн перенесён из предоставленных пользователем React-референсов: орбитальный экран входа/регистрации, стеклянный dashboard, Manrope, мятный и коралловый акценты. Стек Flutter сохранён.
 
 ## Готовые файлы
